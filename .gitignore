@@ -1,0 +1,55 @@
+# Node modules & package managers
+/node_modules
+/.pnp
+.pnp.js
+/.yarn/*
+
+# Next.js build output
+/.next/
+/out/
+/dist/
+/build/
+
+# Vercel deployment
+.vercel
+
+# Testing & coverage
+/coverage
+/jest-*.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS & misc
+.DS_Store
+*.pem
+*.log
+*.tmp
+
+# Local environment files (keep secrets out of git)
+.env
+.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# AI / cache / temporary data
+/cache/
+/tmp/
+/*.cache.json
+/*.tmp.json
+/ai_responses/
+/search_cache.json
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Optional: system-specific files
+Thumbs.db
+desktop.ini
